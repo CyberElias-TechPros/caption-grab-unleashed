@@ -65,6 +65,17 @@
                 <data android:scheme="https" android:host="www.youtube.com" android:pathPrefix="/watch" />
                 <data android:scheme="https" android:host="m.youtube.com" android:pathPrefix="/watch" />
                 <data android:scheme="https" android:host="music.youtube.com" android:pathPrefix="/watch" />
+                <data android:scheme="https" android:host="youtube.com" android:pathPrefix="/shorts/" />
+                <data android:scheme="https" android:host="www.youtube.com" android:pathPrefix="/shorts/" />
+                <data android:scheme="https" android:host="m.youtube.com" android:pathPrefix="/shorts/" />
+                <data android:scheme="https" android:host="music.youtube.com" android:pathPrefix="/shorts/" />
+                <data android:scheme="https" android:host="youtube.com" android:pathPrefix="/live/" />
+                <data android:scheme="https" android:host="www.youtube.com" android:pathPrefix="/live/" />
+                <data android:scheme="https" android:host="m.youtube.com" android:pathPrefix="/live/" />
+                <data android:scheme="https" android:host="music.youtube.com" android:pathPrefix="/live/" />
+                <data android:scheme="https" android:host="youtube.com" android:pathPrefix="/embed/" />
+                <data android:scheme="https" android:host="www.youtube.com" android:pathPrefix="/embed/" />
+                <data android:scheme="https" android:host="m.youtube.com" android:pathPrefix="/embed/" />
                 <data android:scheme="https" android:host="youtu.be" />
             </intent-filter>
         </activity>

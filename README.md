@@ -55,6 +55,8 @@ reading, search, export, sharing, the offline library — runs on the device.
 
 ## 📱 Android app
 
+For a complete product/feature inventory and practical next steps, see **[docs/FEATURES.md](docs/FEATURES.md)**. The current Android client is already a native app—not a web wrapper—and includes share/deep-link intake, an offline transcript library, reader controls, and seven export formats.
+
 ```bash
 cd android
 ./gradlew :app:assembleDebug     # → app/build/outputs/apk/debug/app-debug.apk
